@@ -1,0 +1,51 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# =========================
+# Environment variables (IMPORTANT)
+# =========================
+.env
+
+# =========================
+# IDEs
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# LangChain / LLM caches (optional but useful)
+# =========================
+.langchain/
+.cache/
+
+# =========================
+# Qdrant local storage (if running locally in project dir)
+# =========================
+qdrant_storage/
